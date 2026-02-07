@@ -98,6 +98,7 @@
             btnUseItem.TabIndex = 5;
             btnUseItem.Text = "Использовать";
             btnUseItem.UseVisualStyleBackColor = true;
+            btnUseItem.Click += btnUseItem_Click;
             // 
             // btnDropItem
             // 
@@ -108,6 +109,7 @@
             btnDropItem.TabIndex = 6;
             btnDropItem.Text = "Выбросить";
             btnDropItem.UseVisualStyleBackColor = true;
+            btnDropItem.Click += btnDropItem_Click;
             // 
             // btnNorth
             // 
@@ -117,6 +119,7 @@
             btnNorth.TabIndex = 7;
             btnNorth.Text = "Север";
             btnNorth.UseVisualStyleBackColor = true;
+            btnNorth.Click += btnNorth_Click;
             // 
             // btnSouth
             // 
@@ -126,6 +129,7 @@
             btnSouth.TabIndex = 8;
             btnSouth.Text = "Юг";
             btnSouth.UseVisualStyleBackColor = true;
+            btnSouth.Click += btnSouth_Click;
             // 
             // btnEast
             // 
@@ -135,6 +139,7 @@
             btnEast.TabIndex = 9;
             btnEast.Text = "Восток";
             btnEast.UseVisualStyleBackColor = true;
+            btnEast.Click += btnEast_Click;
             // 
             // btnWest
             // 
@@ -144,6 +149,7 @@
             btnWest.TabIndex = 10;
             btnWest.Text = "Запад";
             btnWest.UseVisualStyleBackColor = true;
+            btnWest.Click += btnWest_Click;
             // 
             // btnInteract
             // 
@@ -153,6 +159,7 @@
             btnInteract.TabIndex = 11;
             btnInteract.Text = "Взаимодействовать";
             btnInteract.UseVisualStyleBackColor = true;
+            btnInteract.Click += btnInteract_Click;
             // 
             // rtbLog
             // 
@@ -173,6 +180,7 @@
             btnSave.TabIndex = 13;
             btnSave.Text = "Сохранить игру";
             btnSave.UseVisualStyleBackColor = true;
+            btnSave.Click += btnSave_Click;
             // 
             // MainForm
             // 
