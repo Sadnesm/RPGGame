@@ -41,7 +41,6 @@
             btnWest = new Button();
             btnInteract = new Button();
             rtbLog = new RichTextBox();
-            btnSave = new Button();
             SuspendLayout();
             // 
             // lblLocationName
@@ -84,7 +83,7 @@
             // 
             lbInventory.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
             lbInventory.FormattingEnabled = true;
-            lbInventory.Location = new Point(223, 330);
+            lbInventory.Location = new Point(221, 269);
             lbInventory.Name = "lbInventory";
             lbInventory.Size = new Size(150, 124);
             lbInventory.TabIndex = 4;
@@ -164,30 +163,18 @@
             // rtbLog
             // 
             rtbLog.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
-            rtbLog.Location = new Point(10, 416);
+            rtbLog.Location = new Point(403, 269);
             rtbLog.Name = "rtbLog";
             rtbLog.ReadOnly = true;
-            rtbLog.Size = new Size(195, 47);
+            rtbLog.Size = new Size(293, 191);
             rtbLog.TabIndex = 12;
             rtbLog.Text = "";
-            // 
-            // btnSave
-            // 
-            btnSave.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
-            btnSave.Location = new Point(437, 425);
-            btnSave.Name = "btnSave";
-            btnSave.Size = new Size(144, 29);
-            btnSave.TabIndex = 13;
-            btnSave.Text = "Сохранить игру";
-            btnSave.UseVisualStyleBackColor = true;
-            btnSave.Click += btnSave_Click;
             // 
             // MainForm
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(715, 476);
-            Controls.Add(btnSave);
             Controls.Add(rtbLog);
             Controls.Add(btnInteract);
             Controls.Add(btnWest);
@@ -202,7 +189,7 @@
             Controls.Add(rtbDescription);
             Controls.Add(lblLocationName);
             Name = "MainForm";
-            Text = "Form1";
+            Text = "Game";
             ResumeLayout(false);
             PerformLayout();
         }
@@ -222,6 +209,5 @@
         private Button btnWest;
         private Button btnInteract;
         private RichTextBox rtbLog;
-        private Button btnSave;
     }
 }

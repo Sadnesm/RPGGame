@@ -13,7 +13,7 @@
         Location tower = new Location { Name = "Башня мага", Description = "Вершина замка, окутанная туманом." };
 
         // Холл - центральный узел
-        hall.North = tower;
+        hall.North = null;
         hall.South = garden;
         hall.West = armory;
         hall.East = library;
@@ -35,7 +35,7 @@
         treasury.North = library;
 
 
-        armory.Objects.Add(new Chest
+        tower.Objects.Add(new Chest
         {
             Name = "Старый сундук",
             ItemInside = new Item { Name = "Ржавый меч", Type = "Weapon" }
@@ -51,6 +51,21 @@
         {
             Name = "Золотой ларец",
             ItemInside = new Item { Name = "Зелье здоровья", Type = "Potion" }
+        });
+
+        library.Objects.Add(new Chest
+        {
+            Name = "Старая шкатулка",
+            ItemInside = new Item { Name = "Серебряный ключ", Type = "Key" }
+        });
+
+        hall.Objects.Add(new Door
+        {
+            Name = "Массивная дубовая дверь",
+            IsLocked = true,
+            RequiredKeyName = "Серебряный ключ",
+            CurrentLocation = hall,
+            TargetLocation = tower
         });
 
         StartingLocation = hall;
