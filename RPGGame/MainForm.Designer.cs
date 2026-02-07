@@ -41,6 +41,9 @@
             btnWest = new Button();
             btnInteract = new Button();
             rtbLog = new RichTextBox();
+            lblInventory = new Label();
+            lblObjects = new Label();
+            label1 = new Label();
             SuspendLayout();
             // 
             // lblLocationName
@@ -66,14 +69,14 @@
             lbObjects.FormattingEnabled = true;
             lbObjects.Location = new Point(279, 44);
             lbObjects.Name = "lbObjects";
-            lbObjects.Size = new Size(123, 184);
+            lbObjects.Size = new Size(155, 84);
             lbObjects.TabIndex = 2;
             // 
             // lblStats
             // 
             lblStats.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
             lblStats.AutoSize = true;
-            lblStats.Location = new Point(10, 330);
+            lblStats.Location = new Point(12, 397);
             lblStats.Name = "lblStats";
             lblStats.Size = new Size(181, 20);
             lblStats.TabIndex = 3;
@@ -83,15 +86,15 @@
             // 
             lbInventory.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
             lbInventory.FormattingEnabled = true;
-            lbInventory.Location = new Point(221, 269);
+            lbInventory.Location = new Point(222, 336);
             lbInventory.Name = "lbInventory";
-            lbInventory.Size = new Size(150, 124);
+            lbInventory.Size = new Size(249, 124);
             lbInventory.TabIndex = 4;
             // 
             // btnUseItem
             // 
             btnUseItem.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
-            btnUseItem.Location = new Point(10, 364);
+            btnUseItem.Location = new Point(11, 431);
             btnUseItem.Name = "btnUseItem";
             btnUseItem.Size = new Size(94, 29);
             btnUseItem.TabIndex = 5;
@@ -102,7 +105,7 @@
             // btnDropItem
             // 
             btnDropItem.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
-            btnDropItem.Location = new Point(111, 364);
+            btnDropItem.Location = new Point(112, 431);
             btnDropItem.Name = "btnDropItem";
             btnDropItem.Size = new Size(94, 29);
             btnDropItem.TabIndex = 6;
@@ -112,7 +115,7 @@
             // 
             // btnNorth
             // 
-            btnNorth.Location = new Point(523, 55);
+            btnNorth.Location = new Point(549, 44);
             btnNorth.Name = "btnNorth";
             btnNorth.Size = new Size(94, 29);
             btnNorth.TabIndex = 7;
@@ -122,7 +125,7 @@
             // 
             // btnSouth
             // 
-            btnSouth.Location = new Point(523, 125);
+            btnSouth.Location = new Point(549, 114);
             btnSouth.Name = "btnSouth";
             btnSouth.Size = new Size(94, 29);
             btnSouth.TabIndex = 8;
@@ -132,7 +135,7 @@
             // 
             // btnEast
             // 
-            btnEast.Location = new Point(602, 90);
+            btnEast.Location = new Point(628, 79);
             btnEast.Name = "btnEast";
             btnEast.Size = new Size(94, 29);
             btnEast.TabIndex = 9;
@@ -142,7 +145,7 @@
             // 
             // btnWest
             // 
-            btnWest.Location = new Point(437, 90);
+            btnWest.Location = new Point(463, 79);
             btnWest.Name = "btnWest";
             btnWest.Size = new Size(94, 29);
             btnWest.TabIndex = 10;
@@ -152,7 +155,7 @@
             // 
             // btnInteract
             // 
-            btnInteract.Location = new Point(437, 199);
+            btnInteract.Location = new Point(279, 148);
             btnInteract.Name = "btnInteract";
             btnInteract.Size = new Size(170, 29);
             btnInteract.TabIndex = 11;
@@ -163,18 +166,49 @@
             // rtbLog
             // 
             rtbLog.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
-            rtbLog.Location = new Point(403, 269);
+            rtbLog.Location = new Point(494, 219);
             rtbLog.Name = "rtbLog";
             rtbLog.ReadOnly = true;
-            rtbLog.Size = new Size(293, 191);
+            rtbLog.Size = new Size(293, 241);
             rtbLog.TabIndex = 12;
             rtbLog.Text = "";
+            // 
+            // lblInventory
+            // 
+            lblInventory.AutoSize = true;
+            lblInventory.Location = new Point(222, 313);
+            lblInventory.Name = "lblInventory";
+            lblInventory.Size = new Size(85, 20);
+            lblInventory.TabIndex = 13;
+            lblInventory.Text = "Инвентарь";
+            lblInventory.Click += label1_Click;
+            // 
+            // lblObjects
+            // 
+            lblObjects.AutoSize = true;
+            lblObjects.Location = new Point(279, 21);
+            lblObjects.Name = "lblObjects";
+            lblObjects.Size = new Size(155, 20);
+            lblObjects.TabIndex = 14;
+            lblObjects.Text = "Предметы в комнате";
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Location = new Point(525, 21);
+            label1.Name = "label1";
+            label1.Size = new Size(139, 20);
+            label1.TabIndex = 15;
+            label1.Text = "Переместиться на:";
             // 
             // MainForm
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(715, 476);
+            ClientSize = new Size(799, 476);
+            Controls.Add(label1);
+            Controls.Add(lblObjects);
+            Controls.Add(lblInventory);
             Controls.Add(rtbLog);
             Controls.Add(btnInteract);
             Controls.Add(btnWest);
@@ -190,6 +224,7 @@
             Controls.Add(lblLocationName);
             Name = "MainForm";
             Text = "Game";
+            Load += MainForm_Load;
             ResumeLayout(false);
             PerformLayout();
         }
@@ -209,5 +244,8 @@
         private Button btnWest;
         private Button btnInteract;
         private RichTextBox rtbLog;
+        private Label lblInventory;
+        private Label lblObjects;
+        private Label label1;
     }
 }

@@ -132,5 +132,15 @@ namespace RPGGame
         {
             rtbLog.AppendText("Игра сохранена в library.json\n");
         }
+
+        private void label1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void MainForm_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }
